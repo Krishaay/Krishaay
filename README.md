@@ -1,0 +1,6 @@
+<p align="center">
+<img src="assets/top.svg" width="100%" align="top" alt="Krishaay Sharma. Final-year computer engineering student at Thapar Institute. I build web apps, browser games and AI agents, and did rollup research at IIT Mandi.">
+<a href="https://the-rise-of-gurt.vercel.app/"><img src="assets/gurt.svg" width="33.333%" align="top" alt="Play The Rise of Gurt, a 2D action RPG that runs in the browser"></a><a href="https://fitsy-agentic-outfit-recommender.vercel.app"><img src="assets/fitsy.svg" width="33.333%" align="top" alt="Try Fitsy, an AI agent that styles clothes you own"></a><a href="https://github.com/Krishaay/zksyncEra-judicialVersion"><img src="assets/zksync.svg" width="33.333%" align="top" alt="Read the code for the zkSync scheduler, where reinforcement learning picks the next rollup transaction"></a>
+<img src="assets/stack.svg" width="100%" align="top" alt="Stack: React, Node.js, Express, Flutter, Dart, Rust, C++, MongoDB, PostgreSQL, Figma, Blender.">
+<a href="mailto:krishaay.s@gmail.com"><img src="assets/email.svg" width="50%" align="top" alt="Email krishaay.s@gmail.com"></a><a href="https://github.com/Krishaay?tab=repositories"><img src="assets/repos.svg" width="50%" align="top" alt="See all my repos"></a>
+</p>
